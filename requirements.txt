@@ -1,0 +1,4 @@
+pyTelegramBotAPI>=4.20,<5
+requests>=2.31,<3
+Pillow>=10,<12
+Flask>=3,<4
